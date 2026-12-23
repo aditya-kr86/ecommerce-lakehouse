@@ -24,7 +24,7 @@ Landing Zone → Bronze → Silver → Gold → Dashboard
 
 ### Week 1: Foundation ✅ (In Progress)
 - [x] Day 1: Environment setup
-- [ ] Day 2: Unity Catalog structure
+- [x] Day 2: Unity Catalog structure
 - [ ] Day 3: Data generation
 - [ ] Day 4: Bronze layer
 - [ ] Day 5: Streaming simulator
