@@ -1,0 +1,8 @@
+bundle:
+  name: ecommerce-lakehouse
+
+# Configuration coming soon
+# This file will define:
+# - Pipelines
+# - Jobs
+# - Deployment targets (dev/prod)
