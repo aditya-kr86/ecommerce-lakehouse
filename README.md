@@ -25,7 +25,7 @@ Landing Zone → Bronze → Silver → Gold → Dashboard
 ### Week 1: Foundation ✅ (In Progress)
 - [x] Day 1: Environment setup
 - [x] Day 2: Unity Catalog structure
-- [ ] Day 3: Data generation
+- [x] Day 3: Data generation
 - [ ] Day 4: Bronze layer
 - [ ] Day 5: Streaming simulator
 
@@ -37,7 +37,7 @@ Landing Zone → Bronze → Silver → Gold → Dashboard
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/ecommerce-lakehouse.git
+git clone https://github.com/aditya-kr86/ecommerce-lakehouse.git
 cd ecommerce-lakehouse
 
 # Install Databricks CLI (coming soon)
